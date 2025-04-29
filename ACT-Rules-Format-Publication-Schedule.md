@@ -1,5 +1,3 @@
-### ACT Rules Format schedule
-
 * 8 May – TF approves sending for REC  
 * 13 May – AGWG approves  
 * 15 May – publication as CR  
